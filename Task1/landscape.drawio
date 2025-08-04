@@ -1,0 +1,279 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.16 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.16">
+  <diagram id="6a731a19-8d31-9384-78a2-239565b7b9f0" name="Page-1">
+    <mxGraphModel dx="-185" dy="747" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vQcbecitoynJgNqhDZtO-149" value="" style="childLayout=tableLayout;recursiveResize=0;shadow=0;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1310" y="820" width="680" height="686" as="geometry" />
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-150" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=0;fillColor=none;strokeColor=inherit;" parent="vQcbecitoynJgNqhDZtO-149" vertex="1">
+          <mxGeometry width="680" height="97" as="geometry" />
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-151" value="" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-150" vertex="1">
+          <mxGeometry width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-152" value="Продажи в сети отделений" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-150" vertex="1">
+          <mxGeometry x="97" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-153" value="Продажи через колл центр" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-150" vertex="1">
+          <mxGeometry x="194" width="96" height="97" as="geometry">
+            <mxRectangle width="96" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-162" value="Digital оповещения клиентов" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-150" vertex="1">
+          <mxGeometry x="290" width="99" height="97" as="geometry">
+            <mxRectangle width="99" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-165" value="Обслуживание депозитных процессов" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-150" vertex="1">
+          <mxGeometry x="389" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-168" value="Обслуживание кредитных процессов" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-150" vertex="1">
+          <mxGeometry x="486" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-171" value="Управление договорами" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-150" vertex="1">
+          <mxGeometry x="583" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-154" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=0;fillColor=none;strokeColor=inherit;" parent="vQcbecitoynJgNqhDZtO-149" vertex="1">
+          <mxGeometry y="97" width="680" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-155" value="Управление обслуживанием в сети отделений" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-154" vertex="1">
+          <mxGeometry width="97" height="96" as="geometry">
+            <mxRectangle width="97" height="96" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-156" value="" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-154" vertex="1">
+          <mxGeometry x="97" width="97" height="96" as="geometry">
+            <mxRectangle width="97" height="96" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-157" value="" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-154" vertex="1">
+          <mxGeometry x="194" width="96" height="96" as="geometry">
+            <mxRectangle width="96" height="96" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-163" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-154" vertex="1">
+          <mxGeometry x="290" width="99" height="96" as="geometry">
+            <mxRectangle width="99" height="96" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-166" value="АБС" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-154" vertex="1">
+          <mxGeometry x="389" width="97" height="96" as="geometry">
+            <mxRectangle width="97" height="96" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-169" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-154" vertex="1">
+          <mxGeometry x="486" width="97" height="96" as="geometry">
+            <mxRectangle width="97" height="96" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-172" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-154" vertex="1">
+          <mxGeometry x="583" width="97" height="96" as="geometry">
+            <mxRectangle width="97" height="96" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-158" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=0;fillColor=none;strokeColor=inherit;" parent="vQcbecitoynJgNqhDZtO-149" vertex="1">
+          <mxGeometry y="193" width="680" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-159" value="Колл центр" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-158" vertex="1">
+          <mxGeometry width="97" height="105" as="geometry">
+            <mxRectangle width="97" height="105" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-160" value="" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-158" vertex="1">
+          <mxGeometry x="97" width="97" height="105" as="geometry">
+            <mxRectangle width="97" height="105" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-161" value="" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-158" vertex="1">
+          <mxGeometry x="194" width="96" height="105" as="geometry">
+            <mxRectangle width="96" height="105" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-164" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-158" vertex="1">
+          <mxGeometry x="290" width="99" height="105" as="geometry">
+            <mxRectangle width="99" height="105" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-167" value="CRM&lt;div&gt;АБС&lt;/div&gt;" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-158" vertex="1">
+          <mxGeometry x="389" width="97" height="105" as="geometry">
+            <mxRectangle width="97" height="105" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-170" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-158" vertex="1">
+          <mxGeometry x="486" width="97" height="105" as="geometry">
+            <mxRectangle width="97" height="105" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-173" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-158" vertex="1">
+          <mxGeometry x="583" width="97" height="105" as="geometry">
+            <mxRectangle width="97" height="105" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-175" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=0;fillColor=none;strokeColor=inherit;" parent="vQcbecitoynJgNqhDZtO-149" vertex="1">
+          <mxGeometry y="298" width="680" height="97" as="geometry" />
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-176" value="IT-отдел" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-175" vertex="1">
+          <mxGeometry width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-177" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-175" vertex="1">
+          <mxGeometry x="97" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-178" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-175" vertex="1">
+          <mxGeometry x="194" width="96" height="97" as="geometry">
+            <mxRectangle width="96" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-179" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-175" vertex="1">
+          <mxGeometry x="290" width="99" height="97" as="geometry">
+            <mxRectangle width="99" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-180" value="АБС" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-175" vertex="1">
+          <mxGeometry x="389" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-181" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-175" vertex="1">
+          <mxGeometry x="486" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-182" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-175" vertex="1">
+          <mxGeometry x="583" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-183" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=0;fillColor=none;strokeColor=inherit;" parent="vQcbecitoynJgNqhDZtO-149" vertex="1">
+          <mxGeometry y="395" width="680" height="97" as="geometry" />
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-184" value="Управление обслуживанием депозитных процессов" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-183" vertex="1">
+          <mxGeometry width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-185" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-183" vertex="1">
+          <mxGeometry x="97" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-186" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-183" vertex="1">
+          <mxGeometry x="194" width="96" height="97" as="geometry">
+            <mxRectangle width="96" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-187" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-183" vertex="1">
+          <mxGeometry x="290" width="99" height="97" as="geometry">
+            <mxRectangle width="99" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-188" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-183" vertex="1">
+          <mxGeometry x="389" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-189" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-183" vertex="1">
+          <mxGeometry x="486" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-190" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-183" vertex="1">
+          <mxGeometry x="583" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-191" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=0;fillColor=none;strokeColor=inherit;" parent="vQcbecitoynJgNqhDZtO-149" vertex="1">
+          <mxGeometry y="492" width="680" height="97" as="geometry" />
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-192" value="Управление обслуживанием кредитных процессов" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-191" vertex="1">
+          <mxGeometry width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-193" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-191" vertex="1">
+          <mxGeometry x="97" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-194" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-191" vertex="1">
+          <mxGeometry x="194" width="96" height="97" as="geometry">
+            <mxRectangle width="96" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-195" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-191" vertex="1">
+          <mxGeometry x="290" width="99" height="97" as="geometry">
+            <mxRectangle width="99" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-196" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-191" vertex="1">
+          <mxGeometry x="389" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-197" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-191" vertex="1">
+          <mxGeometry x="486" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-198" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-191" vertex="1">
+          <mxGeometry x="583" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-199" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=0;fillColor=none;strokeColor=inherit;" parent="vQcbecitoynJgNqhDZtO-149" vertex="1">
+          <mxGeometry y="589" width="680" height="97" as="geometry" />
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-200" value="Команда цифровой трансформации розничного бизнеса" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-199" vertex="1">
+          <mxGeometry width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-201" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-199" vertex="1">
+          <mxGeometry x="97" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-202" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-199" vertex="1">
+          <mxGeometry x="194" width="96" height="97" as="geometry">
+            <mxRectangle width="96" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-203" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-199" vertex="1">
+          <mxGeometry x="290" width="99" height="97" as="geometry">
+            <mxRectangle width="99" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-204" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-199" vertex="1">
+          <mxGeometry x="389" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-205" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-199" vertex="1">
+          <mxGeometry x="486" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vQcbecitoynJgNqhDZtO-206" style="connectable=0;recursiveResize=0;strokeColor=inherit;fillColor=none;align=center;whiteSpace=wrap;html=1;" parent="vQcbecitoynJgNqhDZtO-199" vertex="1">
+          <mxGeometry x="583" width="97" height="97" as="geometry">
+            <mxRectangle width="97" height="97" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
